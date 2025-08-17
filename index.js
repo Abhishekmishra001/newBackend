@@ -10,6 +10,8 @@ const PORT = 3000;
 app.use(express.urlencoded({ extended: false }));
 app.use(express.json());
 
+
+// this is mongo connection 
 mongoose.connect('mongodb://127.0.0.1:27017/blogify').then(e =>console.log('Mongodb connected'))
 
 
